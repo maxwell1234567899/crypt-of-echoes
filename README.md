@@ -1,23 +1,22 @@
- Crypt of Echoes
+# The Dark Cave
 
-A small text-based dungeon game written in Python. Explore the crypt, grab the gear you need, and defeat the Wraith guarding the treasure.
+My first text based adventure game, made while learning Python.
 
-How to play
+## What it does
 
+- Asks for your name
+- Asks if you go "in" or "run"
+- Shows a different ending for each choice
+
+## How to run it
+
+```
 python dungeon.py
+```
 
-Goal: find the key, beat the Wraith in the vault, and claim the treasure.
+## What I'm learning
 
-Commands
-
-| Command | What it does |
-|---|---|
-| `look` | Describe the room again |
-| `go <direction>` | Move (`north`, `south`, `east`, `west`) |
-| `take <item>` | Pick something up |
-| `inventory` | See what you're carrying and your HP |
-| `use potion` | Heal 10 HP |
-| `help` | Show the command list |
-| `quit` | Leave the game |
+- `print` and `input`
+- `if`, `elif` and `else`
 
 Free to chnage. 
